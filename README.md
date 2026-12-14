@@ -26,4 +26,5 @@ Open index.html in a web browser.
 VirtualWorks Web Development Internship - Task 2
 
 ## Live Website
-Will be added after GitHub Pages deployment.
+
+[View Event Registration Website](https://sujithashok75-cpu.github.io/virtualworks-event-registration/)
